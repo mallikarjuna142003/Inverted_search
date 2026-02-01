@@ -1,0 +1,5 @@
+# 0 are 1 file1.txt 1 
+# 7 Hi 2 file1.txt 2 file2.txt 4 
+# 7 hello 2 file1.txt 1 file2.txt 2 
+# 7 how 1 file1.txt 1 
+# 26 123 1 file2.txt 1 
